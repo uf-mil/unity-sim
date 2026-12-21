@@ -77,6 +77,11 @@ source install/setup.bash
 ros2 topic echo /clock
 ```
 
+Install the following packages through the Unity editor: 
+- UnitySensors 
+- UnitySensorsROS
+https://github.com/Field-Robotics-Japan/UnitySensors/tree/master
+
 
 ## Notes 
 
@@ -86,7 +91,7 @@ ros2 topic echo /clock
     - shared sensor code 
 - Next steps in sim/Assets/vehicles/sub`: 
     - Test vehicles with thrusters with pub/sub should transmit data 
-    - sub import mesh from gazebo sim 
+    - ~~ sub import mesh from gazebo sim ~~
     - Bouyancy V1 
     - Bouyancy Tuning 
 - Next steps in sim/Assets/vehicles/drone`: 

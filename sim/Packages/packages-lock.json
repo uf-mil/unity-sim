@@ -1,8 +1,27 @@
 {
   "dependencies": {
+    "com.frj.unity-sensors": {
+      "version": "https://github.com/Field-Robotics-Japan/UnitySensors.git?path=/Assets/UnitySensors#v3.0.0b",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.burst": "1.6.6"
+      },
+      "hash": "7aaf67b34e0265982fdf30f06a94117941093060"
+    },
+    "com.frj.unity-sensors-ros": {
+      "version": "https://github.com/Field-Robotics-Japan/UnitySensors.git?path=/Assets/UnitySensorsROS#v3.0.0b",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.frj.unity-sensors": "2.0.4",
+        "com.unity.robotics.ros-tcp-connector": "0.7.0-preview"
+      },
+      "hash": "7aaf67b34e0265982fdf30f06a94117941093060"
+    },
     "com.unity.burst": {
       "version": "2.0.0",
-      "depth": 2,
+      "depth": 1,
       "source": "builtin",
       "dependencies": {}
     },
