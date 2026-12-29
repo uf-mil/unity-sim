@@ -2878,7 +2878,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ca95822c537f4f6f969644a3ae52f16, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Buoyancy
-  robot: {fileID: 682158588}
+  robot: {fileID: 1972465654}
   waterY: 0
   height: 0.3
   buoyancyRatio: 1.1

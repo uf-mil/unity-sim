@@ -24,9 +24,12 @@ public class Buoyancy : MonoBehaviour
         Vector3 com = sum / totalMass;
         // assumes the sub starts upright
         localCob = transform.InverseTransformPoint(com + Vector3.up * cobAboveCom);
+
+        // stepping shared physics clock. 
+        Shared_SimClock.Instance.PreStep += Step;
     }
 
-    void FixedUpdate()
+    void Step(float dt) 
     {
         Vector3 point = transform.TransformPoint(localCob);
         float submerged = Mathf.Clamp01((waterY - point.y) / height + 0.5f);
@@ -34,5 +37,10 @@ public class Buoyancy : MonoBehaviour
         body.AddForceAtPosition(Vector3.up * force, point);
         if (Time.frameCount % 60 == 0)
             Debug.Log($"mass={totalMass} force={force} submerged={submerged} y={point.y} waterY={waterY}");
+    }
+    void OnDestroy()
+    {
+        if (Shared_SimClock.Instance != null)
+            Shared_SimClock.Instance.PreStep -= Step;
     }
 }
