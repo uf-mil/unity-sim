@@ -87,13 +87,13 @@ https://github.com/Field-Robotics-Japan/UnitySensors/tree/master
 
 - Test scripts live in `sim/Assets/Test/` and are prefixed `Test_`. Real vehicle code goes elsewhere.
 - Next steps in sim/Assets/core`: 
-    - Shared sim clock (Only one for the scene)
+    - ~~Shared sim clock (Only one for the scene)~~
     - shared sensor code 
     - ~~ Add water ~~
 - Next steps in sim/Assets/vehicles/sub`: 
     - Test vehicles with thrusters with pub/sub should transmit data 
     - ~~ sub import mesh from gazebo sim ~~
-    - Bouyancy V1 
+    - ~~Bouyancy V1 ~~
     - Bouyancy Tuning 
 - Next steps in sim/Assets/vehicles/drone`: 
     - ardupilot sitl integration 
