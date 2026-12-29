@@ -2712,6 +2712,7 @@ GameObject:
   - component: {fileID: 719619801}
   - component: {fileID: 719619800}
   - component: {fileID: 719619799}
+  - component: {fileID: 719619803}
   m_Layer: 0
   m_Name: base_link
   m_TagString: Untagged
@@ -2865,6 +2866,23 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.Robotics.UrdfImporter::Unity.Robotics.UrdfImporter.UrdfLink
   IsBaseLink: 0
+--- !u!114 &719619803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 719619797}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ca95822c537f4f6f969644a3ae52f16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Buoyancy
+  robot: {fileID: 682158588}
+  waterY: 0
+  height: 0.3
+  buoyancyRatio: 1.1
+  cobAboveCom: 0.05
 --- !u!1 &729002804
 GameObject:
   m_ObjectHideFlags: 8
@@ -8642,7 +8660,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1972465651}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d607ea46a579d44c4b19a6322ce4b9b2, type: 3}
   m_Name: 
@@ -9764,6 +9782,14 @@ PrefabInstance:
     - target: {fileID: 3933840860249668957, guid: 41c0817de7fb0524391776a3282a69c0, type: 3}
       propertyPath: m_Name
       value: water
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694927901377742615, guid: 41c0817de7fb0524391776a3282a69c0, type: 3}
+      propertyPath: m_Convex
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4694927901377742615, guid: 41c0817de7fb0524391776a3282a69c0, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
