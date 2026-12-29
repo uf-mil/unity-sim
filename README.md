@@ -89,18 +89,18 @@ https://github.com/Field-Robotics-Japan/UnitySensors/tree/master
 - Next steps in sim/Assets/core`: 
     - ~~Shared sim clock (Only one for the scene)~~
     - shared sensor code 
-    - ~~ Add water ~~
+    - ~~Add water~~
 - Next steps in sim/Assets/vehicles/sub`: 
     - Test vehicles with thrusters with pub/sub should transmit data 
-    - ~~ sub import mesh from gazebo sim ~~
-    - ~~Bouyancy V1 ~~
+    - ~~sub import mesh from gazebo sim~~
+    - ~~Bouyancy V1~~
     - Bouyancy Tuning 
 - Next steps in sim/Assets/vehicles/drone`: 
     - ardupilot sitl integration 
 - Next steps in sim/Assets/vehicles/boat`: 
     - might need to make mesh for boat (starting from scratch)
 - Next steps in sim/Assets/env`: 
-    - ~~ water ~~
+    - ~~water~~
     - lighting 
 - Next steps in sim/Assets/scenes`: 
     - combined mutli-vehicle scene 
